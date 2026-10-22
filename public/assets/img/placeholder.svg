@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Chưa có ảnh">
+  <rect width="800" height="500" fill="#f6e7e7"/>
+  <path d="M250 360 L400 180 L550 360 Z" fill="#d9b3b3"/>
+  <rect x="330" y="300" width="140" height="60" fill="#c99"/>
+  <text x="400" y="420" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#8b1e1e">Chưa có ảnh</text>
+</svg>

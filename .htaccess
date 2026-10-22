@@ -1,0 +1,5 @@
+# Dùng khi đặt cả project trong htdocs: chặn truy cập trực tiếp mã nguồn, cấu hình, SQL.
+RewriteEngine On
+RewriteRule ^(config|src|templates|database)(/|$) - [F,L]
+RewriteRule ^\.git - [F,L]
+RewriteRule ^$ public/ [R=302,L]
