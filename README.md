@@ -2,6 +2,16 @@
 
 Đồ án PHP 8 + MySQL (PDO) + Bootstrap 5, chạy trên XAMPP.
 
+## Tài liệu đồ án
+
+Báo cáo, slide thuyết trình và poster nằm trong thư mục [`tai-lieu-do-an/`](tai-lieu-do-an/):
+
+| Tài liệu | File |
+|---|---|
+| Báo cáo đồ án | [BaoCao_DoAn_DiSanViet.pdf](tai-lieu-do-an/BaoCao_DoAn_DiSanViet.pdf) · [.docx](tai-lieu-do-an/BaoCao_DoAn_DiSanViet.docx) |
+| Slide thuyết trình | [SlideThuyetTrinh_DiSanViet.pdf](tai-lieu-do-an/SlideThuyetTrinh_DiSanViet.pdf) · [.pptx](tai-lieu-do-an/SlideThuyetTrinh_DiSanViet.pptx) |
+| Poster (A3) | [Poster_DiSanViet_A3.pdf](tai-lieu-do-an/Poster_DiSanViet_A3.pdf) · [.png](tai-lieu-do-an/Poster_DiSanViet_A3.png) |
+
 ## 1. Cài đặt với XAMPP
 
 1. Cài XAMPP có **PHP 8.x**. Mở XAMPP Control Panel, bấm Start cho **Apache** và **MySQL**.
@@ -45,6 +55,7 @@ public/      thư mục truy cập được từ trình duyệt (đường dẫn
   index.php, sites.php, detail.php, provinces.php, ...   trang công khai
   admin/                                                  trang quản trị
   assets/, uploads/
+tai-lieu-do-an/  báo cáo, slide thuyết trình, poster
 ```
 
 ## 4. Bảo mật đã áp dụng
