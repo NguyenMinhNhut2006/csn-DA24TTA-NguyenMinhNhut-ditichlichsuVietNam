@@ -3,10 +3,11 @@
 Đồ án PHP 8 + MySQL (PDO) + Bootstrap 5, chạy trên XAMPP.
 
 - **Sinh viên thực hiện:** Nguyễn Minh Nhựt – MSSV 110124143 – Lớp DA24TTA
+- **Liên hệ:** Email nguyennhut.dh2021@gmail.com – Điện thoại 0979045171
 - **Giảng viên hướng dẫn:** ThS. Trầm Hoàng Nam
 - Đồ án cơ sở ngành, Khoa Công nghệ Thông tin, Trường Đại học Trà Vinh, năm 2026
 
-## Tài liệu đồ án (thư mục `thesis/`)
+## Tài liệu đồ án (thư mục `thesis/` và `progress-report/`)
 
 | Tài liệu | File |
 |---|---|
@@ -15,6 +16,7 @@
 | Slide thuyết trình | [thesis/abs/SlideThuyetTrinh_DiSanViet.pptx](thesis/abs/SlideThuyetTrinh_DiSanViet.pptx) · [.pdf](thesis/abs/SlideThuyetTrinh_DiSanViet.pdf) |
 | Poster 60 × 90 cm (bản nộp) | [thesis/abs/Poster_DiSanViet_60x90.pdf](thesis/abs/Poster_DiSanViet_60x90.pdf) · [.png](thesis/abs/Poster_DiSanViet_60x90.png) |
 | Poster khổ A3 | [thesis/abs/Poster_DiSanViet_A3.pdf](thesis/abs/Poster_DiSanViet_A3.pdf) · [.png](thesis/abs/Poster_DiSanViet_A3.png) |
+| Báo cáo tiến độ | [progress-report/BaoCaoTienDo_DoAnCoSoNganh_2026.doc](progress-report/BaoCaoTienDo_DoAnCoSoNganh_2026.doc) |
 
 ## 1. Cài đặt với XAMPP
 
@@ -55,6 +57,7 @@ Các file cài đặt và dữ liệu nằm trong thư mục [`setup/`](setup/).
 
 ```
 thesis/      tài liệu đồ án: doc/ (báo cáo .docx), pdf/ (báo cáo .pdf), abs/ (slide, poster 60×90 và A3)
+progress-report/  báo cáo tiến độ
 setup/       file cài đặt CSDL và dữ liệu: full_setup.sql, upgrade.sql, noi_dung_di_tich.sql, anh_di_tich.sql
 --- mã nguồn website ---
 src/         bootstrap.php (nạp mọi thứ, câu truy vấn di tích chuẩn), db.php (kết nối PDO),
