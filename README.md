@@ -13,7 +13,7 @@
 |---|---|
 | Báo cáo đồ án (.DOC) | [thesis/doc/BaoCao_DoAn_DiSanViet.docx](thesis/doc/BaoCao_DoAn_DiSanViet.docx) |
 | Báo cáo đồ án (.PDF) | [thesis/pdf/BaoCao_DoAn_DiSanViet.pdf](thesis/pdf/BaoCao_DoAn_DiSanViet.pdf) |
-| Slide thuyết trình | [thesis/abs/SlideThuyetTrinh_DiSanViet.pptx](thesis/abs/SlideThuyetTrinh_DiSanViet.pptx) · [.pdf](thesis/abs/SlideThuyetTrinh_DiSanViet.pdf) |
+| Slide thuyết trình | [thesis/abs/SlideThuyetTrinh_DiSanViet.pptx](thesis/abs/SlideThuyetTrinh_DiSanViet.pptx) |
 | Poster 60 × 90 cm (bản nộp) | [thesis/abs/Poster_DiSanViet_60x90.pdf](thesis/abs/Poster_DiSanViet_60x90.pdf) · [.png](thesis/abs/Poster_DiSanViet_60x90.png) |
 | Poster khổ A3 | [thesis/abs/Poster_DiSanViet_A3.pdf](thesis/abs/Poster_DiSanViet_A3.pdf) · [.png](thesis/abs/Poster_DiSanViet_A3.png) |
 | Báo cáo tiến độ | [progress-report/BaoCaoTienDo_DoAnCoSoNganh_2026.doc](progress-report/BaoCaoTienDo_DoAnCoSoNganh_2026.doc) |
