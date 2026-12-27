@@ -1,0 +1,26 @@
+# Đường dẫn tiếng Việt thân thiện cho người dùng
+RewriteEngine On
+
+# ---- Trang người dùng ----
+RewriteRule ^di-tich/?$                     sites.php        [L,QSA]
+RewriteRule ^di-tich/([0-9]+)(-[^/]*)?/?$   detail.php?id=$1 [L,QSA]
+RewriteRule ^dang-nhap/?$                   login.php        [L,QSA]
+RewriteRule ^dang-ky/?$                     register.php     [L,QSA]
+RewriteRule ^dang-xuat/?$                   logout.php       [L,QSA]
+RewriteRule ^tai-khoan/?$                   account.php      [L,QSA]
+RewriteRule ^tinh-thanh/?$                  provinces.php    [L,QSA]
+RewriteRule ^gioi-thieu/?$                  about.php        [L,QSA]
+
+# ---- Trang quản trị ----
+RewriteRule ^quan-tri/?$                    admin/index.php     [L,QSA]
+RewriteRule ^quan-tri/dang-nhap/?$          admin/login.php     [L,QSA]
+RewriteRule ^quan-tri/dang-xuat/?$          admin/logout.php    [L,QSA]
+RewriteRule ^quan-tri/di-tich/?$            admin/sites.php     [L,QSA]
+RewriteRule ^quan-tri/them-di-tich/?$       admin/site_add.php  [L,QSA]
+RewriteRule ^quan-tri/sua-di-tich/?$        admin/site_edit.php [L,QSA]
+RewriteRule ^quan-tri/tinh-thanh/?$         admin/provinces.php [L,QSA]
+RewriteRule ^quan-tri/loai-di-tich/?$       admin/types.php     [L,QSA]
+RewriteRule ^quan-tri/nguoi-dung/?$         admin/users.php     [L,QSA]
+RewriteRule ^quan-tri/binh-luan/?$          admin/comments.php  [L,QSA]
+
+ErrorDocument 404 /di-tich/public/404.php

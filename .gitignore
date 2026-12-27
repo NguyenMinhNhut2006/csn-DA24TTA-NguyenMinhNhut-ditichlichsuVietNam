@@ -1,3 +1,5 @@
 config/config.php
 public/uploads/*
 !public/uploads/.htaccess
+# Ảnh di tích lấy từ Wikimedia Commons (giấy phép tự do), cần để web hiển thị đúng
+!public/uploads/ditich-*
