@@ -64,3 +64,43 @@ public/      thư mục truy cập được từ trình duyệt (đường dẫn
 Nội dung di tích đối chiếu với Wikipedia tiếng Việt, cổng thông tin địa phương và báo chí chính thống
 (nguồn lưu ở cột `source_url`). Ảnh trong `public/uploads/ditich-*.jpg` lấy từ Wikimedia Commons với
 giấy phép tự do; tác giả và giấy phép của từng ảnh ghi trong `database/anh_di_tich.sql` và hiện ngay dưới ảnh trên web.
+
+## 6. Nhật ký cập nhật
+
+Xem chi tiết từng thay đổi ở mục [Commits](../../commits/main) của repository.
+
+### 21/10/2026 – Khởi tạo repository
+- Tạo repository (commit `81d035f`).
+
+### 22/10/2026 – Phiên bản đầu tiên (commit `3b0826b`)
+- Trang công khai: trang chủ, danh sách di tích có tìm kiếm, lọc và phân trang, trang chi tiết di tích.
+- Trang quản trị (chỉ một vai trò admin): đăng nhập, thêm/sửa/xóa di tích, quản lý ảnh, tỉnh thành, loại di tích.
+- CSDL 5 bảng: `users`, `provinces`, `heritage_types`, `heritage_sites`, `heritage_images` (`schema.sql`, `seed.sql`).
+- Mã nguồn chia theo `src/models`, giao diện Bootstrap 5 lưu trong thư mục `vendor`.
+
+### 27/12/2026 – Phiên bản hoàn thiện (commit `8631da7`)
+Gộp toàn bộ phần phát triển tiếp theo trên máy, gồm:
+
+**Người dùng và cộng đồng**
+- Đăng ký, đăng nhập, trang tài khoản cho thành viên (vai trò `user` bên cạnh `admin`).
+- Bình luận kèm chấm sao, danh sách di tích yêu thích, đếm lượt xem mỗi di tích.
+- Trang quản trị có thêm quản lý người dùng và quản lý bình luận.
+
+**Nội dung**
+- 34 tỉnh thành theo sắp xếp đơn vị hành chính từ 01/7/2025, nhóm theo miền, có trang tỉnh thành riêng.
+- Nội dung di tích đối chiếu nguồn (`noi_dung_di_tich.sql`), ảnh Wikimedia Commons có ghi tác giả (`anh_di_tich.sql`).
+- File cài đặt mới `full_setup.sql` và file nâng cấp `upgrade.sql` cho CSDL cũ.
+
+**Giao diện**
+- Giao diện mới mang họa tiết truyền thống (trống đồng, Khuê Văn Các, chim Lạc…), trang 404, trang giới thiệu, dòng lịch sử.
+- Đường dẫn thân thiện tiếng Việt (`/di-tich`, `/tinh-thanh`, `/quan-tri`…).
+
+**Theo góp ý của giảng viên (24/12/2026)**
+- Thêm bảng xếp hạng trên trang chủ: top 5 di tích được đánh giá tốt nhất và top 5 di tích được xem nhiều nhất.
+- Bảng điều khiển quản trị có thêm mục "Đánh giá tốt nhất".
+- Sắp xếp theo đánh giá/lượt xem ở trang danh sách có tiêu chí phụ khi bằng điểm.
+
+**Theo nhận xét báo cáo (27/12/2026)**
+- Hàm `save_uploaded_image`: kiểm tra MIME thật bằng `getimagesize` + `finfo`, đuôi file phải khớp loại ảnh, chặn file có chèn mã `<?php`.
+- Kiểm thử bảo mật thực tế: chèn `<script>` vào bình luận (hiển thị dạng chữ, không chạy), tải file `.php` đổi đuôi `.jpg` và ảnh giả có chèn mã PHP (đều bị từ chối).
+- Nới rộng cột "Loại" ở trang quản lý tỉnh thành để không bị cắt chữ "Thành phố".
