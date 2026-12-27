@@ -2,35 +2,41 @@
 
 Đồ án PHP 8 + MySQL (PDO) + Bootstrap 5, chạy trên XAMPP.
 
-## Tài liệu đồ án
+- **Sinh viên thực hiện:** Nguyễn Minh Nhựt – MSSV 110124143 – Lớp DA24TTA
+- **Giảng viên hướng dẫn:** ThS. Trầm Hoàng Nam
+- Đồ án cơ sở ngành, Khoa Công nghệ Thông tin, Trường Đại học Trà Vinh, năm 2026
 
-Báo cáo, slide thuyết trình và poster nằm trong thư mục [`tai-lieu-do-an/`](tai-lieu-do-an/):
+## Tài liệu đồ án (thư mục `thesis/`)
 
 | Tài liệu | File |
 |---|---|
-| Báo cáo đồ án | [BaoCao_DoAn_DiSanViet.pdf](tai-lieu-do-an/BaoCao_DoAn_DiSanViet.pdf) · [.docx](tai-lieu-do-an/BaoCao_DoAn_DiSanViet.docx) |
-| Slide thuyết trình | [SlideThuyetTrinh_DiSanViet.pdf](tai-lieu-do-an/SlideThuyetTrinh_DiSanViet.pdf) · [.pptx](tai-lieu-do-an/SlideThuyetTrinh_DiSanViet.pptx) |
-| Poster (A3) | [Poster_DiSanViet_A3.pdf](tai-lieu-do-an/Poster_DiSanViet_A3.pdf) · [.png](tai-lieu-do-an/Poster_DiSanViet_A3.png) |
+| Báo cáo đồ án (.DOC) | [thesis/doc/BaoCao_DoAn_DiSanViet.docx](thesis/doc/BaoCao_DoAn_DiSanViet.docx) |
+| Báo cáo đồ án (.PDF) | [thesis/pdf/BaoCao_DoAn_DiSanViet.pdf](thesis/pdf/BaoCao_DoAn_DiSanViet.pdf) |
+| Slide thuyết trình | [thesis/abs/SlideThuyetTrinh_DiSanViet.pptx](thesis/abs/SlideThuyetTrinh_DiSanViet.pptx) · [.pdf](thesis/abs/SlideThuyetTrinh_DiSanViet.pdf) |
+| Poster | [thesis/abs/Poster_DiSanViet_A3.pdf](thesis/abs/Poster_DiSanViet_A3.pdf) · [.png](thesis/abs/Poster_DiSanViet_A3.png) |
 
 ## 1. Cài đặt với XAMPP
 
-1. Cài XAMPP có **PHP 8.x**. Mở XAMPP Control Panel, bấm Start cho **Apache** và **MySQL**.
-2. Sao chép cả thư mục dự án vào `C:\xampp\htdocs\di-tich`.
-3. Tạo cơ sở dữ liệu `heritage_db`. Mở http://localhost/phpmyadmin, tab **Import**, lần lượt import:
-   1. `database/full_setup.sql` (tạo mới CSDL, **xóa** CSDL `heritage_db` cũ nếu có),
-   2. `database/noi_dung_di_tich.sql` (nội dung di tích đã đối chiếu nguồn),
-   3. `database/anh_di_tich.sql` (gắn ảnh Wikimedia Commons có sẵn trong `public/uploads/`).
+Các file cài đặt và dữ liệu nằm trong thư mục [`setup/`](setup/).
 
-   Hoặc dùng dòng lệnh tại thư mục dự án:
+1. Cài XAMPP có **PHP 8.x**. Mở XAMPP Control Panel, bấm Start cho **Apache** và **MySQL**.
+2. Tải repository về (nút **Code → Download ZIP** hoặc `git clone`), giải nén rồi đặt cả thư mục vào
+   `C:\xampp\htdocs` với tên **`di-tich`**, tức là có `C:\xampp\htdocs\di-tich\public\index.php`.
+3. Tạo cơ sở dữ liệu `heritage_db`. Mở http://localhost/phpmyadmin, tab **Import**, lần lượt import:
+   1. `setup/full_setup.sql` (tạo mới CSDL, **xóa** CSDL `heritage_db` cũ nếu có),
+   2. `setup/noi_dung_di_tich.sql` (nội dung di tích đã đối chiếu nguồn),
+   3. `setup/anh_di_tich.sql` (gắn ảnh Wikimedia Commons có sẵn trong `public/uploads/`).
+
+   Hoặc dùng dòng lệnh tại thư mục `C:\xampp\htdocs\di-tich`:
    ```
-   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 < database\full_setup.sql
-   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 heritage_db < database\noi_dung_di_tich.sql
-   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 heritage_db < database\anh_di_tich.sql
+   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 < setup\full_setup.sql
+   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 heritage_db < setup\noi_dung_di_tich.sql
+   C:\xampp\mysql\bin\mysql.exe -u root --default-character-set=utf8mb4 heritage_db < setup\anh_di_tich.sql
    ```
-   Đã có CSDL từ phiên bản cũ thì chạy `database/upgrade.sql` thay cho bước 1 để giữ dữ liệu.
+   Đã có CSDL từ phiên bản cũ thì chạy `setup/upgrade.sql` thay cho bước 1 để giữ dữ liệu.
 4. Thông tin kết nối MySQL nằm trong `src/db.php` (mặc định XAMPP: user `root`, mật khẩu rỗng).
 5. Mở website: http://localhost/di-tich/public, trang quản trị: http://localhost/di-tich/public/quan-tri.
-   Tài khoản mẫu ghi ở đầu file `database/full_setup.sql`; hãy đổi mật khẩu sau khi cài.
+   Tài khoản mẫu ghi ở đầu file `setup/full_setup.sql`; hãy đổi mật khẩu sau khi cài.
 
 > Cần bật `mod_rewrite` của Apache (XAMPP bật sẵn) và các extension `pdo_mysql`, `mbstring`, `fileinfo`.
 
@@ -47,7 +53,9 @@ Báo cáo, slide thuyết trình và poster nằm trong thư mục [`tai-lieu-do
 ## 3. Cấu trúc thư mục
 
 ```
-database/    full_setup.sql, upgrade.sql, noi_dung_di_tich.sql, anh_di_tich.sql
+thesis/      tài liệu đồ án: doc/ (báo cáo .docx), pdf/ (báo cáo .pdf), abs/ (slide, poster)
+setup/       file cài đặt CSDL và dữ liệu: full_setup.sql, upgrade.sql, noi_dung_di_tich.sql, anh_di_tich.sql
+--- mã nguồn website ---
 src/         bootstrap.php (nạp mọi thứ, câu truy vấn di tích chuẩn), db.php (kết nối PDO),
              functions.php (e(), CSRF, flash, upload ảnh...), auth.php, site_form.php, site_info.php
 templates/   phần đầu/cuối trang, thẻ di tích, form di tích của trang quản trị
@@ -55,8 +63,10 @@ public/      thư mục truy cập được từ trình duyệt (đường dẫn
   index.php, sites.php, detail.php, provinces.php, ...   trang công khai
   admin/                                                  trang quản trị
   assets/, uploads/
-tai-lieu-do-an/  báo cáo, slide thuyết trình, poster
 ```
+
+Mã nguồn được giữ ở thư mục gốc (`src/`, `templates/`, `public/`) thay vì gom vào một thư mục riêng,
+để chỉ cần đặt cả repository vào `htdocs` là website chạy ngay, không phải sửa đường dẫn.
 
 ## 4. Bảo mật đã áp dụng
 
@@ -74,7 +84,7 @@ tai-lieu-do-an/  báo cáo, slide thuyết trình, poster
 
 Nội dung di tích đối chiếu với Wikipedia tiếng Việt, cổng thông tin địa phương và báo chí chính thống
 (nguồn lưu ở cột `source_url`). Ảnh trong `public/uploads/ditich-*.jpg` lấy từ Wikimedia Commons với
-giấy phép tự do; tác giả và giấy phép của từng ảnh ghi trong `database/anh_di_tich.sql` và hiện ngay dưới ảnh trên web.
+giấy phép tự do; tác giả và giấy phép của từng ảnh ghi trong `setup/anh_di_tich.sql` và hiện ngay dưới ảnh trên web.
 
 ## 6. Nhật ký cập nhật
 
