@@ -3,7 +3,7 @@
 Đồ án PHP 8 + MySQL (PDO) + Bootstrap 5, chạy trên XAMPP.
 
 - **Sinh viên thực hiện:** Nguyễn Minh Nhựt – MSSV 110124143 – Lớp DA24TTA
-- **Liên hệ:** Email nguyennhut.dh2021@gmail.com – Điện thoại 0979045171
+- **Liên hệ:** Email nguyennhut.dh2021@gmail.com – Điện thoại 0979452171
 - **Giảng viên hướng dẫn:** ThS. Trầm Hoàng Nam
 - Đồ án cơ sở ngành, Khoa Công nghệ Thông tin, Trường Đại học Trà Vinh, năm 2026
 
